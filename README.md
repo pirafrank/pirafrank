@@ -12,6 +12,7 @@ My open-source work lives here on GitHub, while packages get published on:
 - [rubygems.org](https://rubygems.org/profiles/pirafrank)
 - [Docker Hub](https://hub.docker.com/u/pirafrank)
 - [Azure Marketplace](https://marketplace.visualstudio.com/publishers/pirafrank)
+- [Ansible Galaxy](https://galaxy.ansible.com/ui/namespaces/pirafrank/)
 
 If you want to know more, have a look at my [Projects](https://fpira.com/projects) page.
 
