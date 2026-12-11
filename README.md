@@ -18,7 +18,7 @@ If you want to know more, have a look at my [Projects](https://fpira.com/project
 
 ## Blog
 
-I occasionally share updates on [social media](https://fpira.com/contacts) and write on my blog. Visit [my website](https://fpira.com) to check out my latest articles.
+I occasionally share updates on [social media](https://fpira.com/contacts) and write on my blog. Visit [my website](https://fpira.com) to check out for latest posts and news.
 
 ---
 
